@@ -4,10 +4,10 @@ public class Evenodd{
         Scanner sc=new Scanner(System.in);
         int n=sc.nextInt();
         if(n%2==0){
-            System.out.println("Even");
+            System.out.println("Odd");
         }
         else{
-            System.out.println("Odd");
+            System.out.println("Even ");
         }
     }
 } 
